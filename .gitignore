@@ -1,0 +1,19 @@
+# Compiled binaries / objects
+*.o
+*.out
+*.exe
+a.out
+npuzzle
+mancala
+tsp
+dtree
+
+# Generated TSP output (the submitted results/tsp_results.csv is kept on purpose)
+benchmark_data/tsp_results.csv
+
+# OS / editor noise
+.DS_Store
+.vscode/
+
+# Large media (the course TSP walkthrough video is intentionally excluded)
+*.mp4
