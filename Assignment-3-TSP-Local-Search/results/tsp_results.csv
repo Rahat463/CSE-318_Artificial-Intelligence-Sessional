@@ -1,0 +1,190 @@
+Filename,Heuristic,Initial Tour Length,Perturbative,Improved Tour Length,Improvement
+a280.tsp,Nearest Neighbour,3148.11,2-opt,2840.08,308.032
+a280.tsp,Nearest Neighbour,3148.11,Node Swap,3089.44,58.6735
+a280.tsp,Nearest Neighbour,3148.11,Node Shift,3130.22,17.8885
+a280.tsp,Nearest Insertion,3101.79,2-opt,2826.15,275.64
+a280.tsp,Nearest Insertion,3101.79,Node Swap,3040.45,61.3481
+a280.tsp,Nearest Insertion,3101.79,Node Shift,3081.79,20
+a280.tsp,Farthest Insertion,2971.37,2-opt,2874.37,96.9982
+a280.tsp,Farthest Insertion,2971.37,Node Swap,2920.22,51.1494
+a280.tsp,Farthest Insertion,2971.37,Node Shift,2953.48,17.8885
+berlin52.tsp,Nearest Neighbour,8980.92,2-opt,8060.65,920.267
+berlin52.tsp,Nearest Neighbour,8980.92,Node Swap,8508.71,472.207
+berlin52.tsp,Nearest Neighbour,8980.92,Node Shift,8951.01,29.9102
+berlin52.tsp,Nearest Insertion,9014.89,2-opt,8545.14,469.755
+berlin52.tsp,Nearest Insertion,9014.89,Node Swap,8899.83,115.062
+berlin52.tsp,Nearest Insertion,9014.89,Node Shift,8966.78,48.1173
+berlin52.tsp,Farthest Insertion,8308.6,2-opt,8196.16,112.444
+berlin52.tsp,Farthest Insertion,8308.6,Node Swap,8196.16,112.444
+berlin52.tsp,Farthest Insertion,8308.6,Node Shift,8297.2,11.3993
+bier127.tsp,Nearest Neighbour,135752,2-opt,124974,10777.9
+bier127.tsp,Nearest Neighbour,135752,Node Swap,128540,7211.46
+bier127.tsp,Nearest Neighbour,135752,Node Shift,135492,259.384
+bier127.tsp,Nearest Insertion,140691,2-opt,134889,5801.87
+bier127.tsp,Nearest Insertion,140691,Node Swap,138984,1707.36
+bier127.tsp,Nearest Insertion,140691,Node Shift,140553,137.89
+bier127.tsp,Farthest Insertion,129734,2-opt,128672,1061.69
+bier127.tsp,Farthest Insertion,129734,Node Swap,129734,0
+bier127.tsp,Farthest Insertion,129734,Node Shift,129660,73.3518
+ch130.tsp,Nearest Neighbour,7575.29,2-opt,6741.95,833.337
+ch130.tsp,Nearest Neighbour,7575.29,Node Swap,7404.23,171.058
+ch130.tsp,Nearest Neighbour,7575.29,Node Shift,7537.8,37.489
+ch130.tsp,Nearest Insertion,7279.21,2-opt,6685.54,593.664
+ch130.tsp,Nearest Insertion,7279.21,Node Swap,6702.55,576.655
+ch130.tsp,Nearest Insertion,7279.21,Node Shift,7163.53,115.673
+ch130.tsp,Farthest Insertion,6493.75,2-opt,6485.6,8.14912
+ch130.tsp,Farthest Insertion,6493.75,Node Swap,6485.6,8.14912
+ch130.tsp,Farthest Insertion,6493.75,Node Shift,6486.58,7.16928
+ch150.tsp,Nearest Neighbour,8194.61,2-opt,6665.32,1529.3
+ch150.tsp,Nearest Neighbour,8194.61,Node Swap,8065.07,129.545
+ch150.tsp,Nearest Neighbour,8194.61,Node Shift,8182.13,12.4814
+ch150.tsp,Nearest Insertion,7994.29,2-opt,7466.9,527.385
+ch150.tsp,Nearest Insertion,7994.29,Node Swap,7696.01,298.278
+ch150.tsp,Nearest Insertion,7994.29,Node Shift,7992.6,1.68582
+ch150.tsp,Farthest Insertion,7212.42,2-opt,7150.48,61.9403
+ch150.tsp,Farthest Insertion,7212.42,Node Swap,7169.19,43.2245
+ch150.tsp,Farthest Insertion,7212.42,Node Shift,7199.94,12.4814
+eil51.tsp,Nearest Neighbour,513.61,2-opt,440.9,72.7104
+eil51.tsp,Nearest Neighbour,513.61,Node Swap,482.237,31.3728
+eil51.tsp,Nearest Neighbour,513.61,Node Shift,511.118,2.49202
+eil51.tsp,Nearest Insertion,496.252,2-opt,457.737,38.5151
+eil51.tsp,Nearest Insertion,496.252,Node Swap,480.249,16.0032
+eil51.tsp,Nearest Insertion,496.252,Node Shift,494.84,1.41233
+eil51.tsp,Farthest Insertion,470.294,2-opt,458.312,11.9823
+eil51.tsp,Farthest Insertion,470.294,Node Swap,458.312,11.9823
+eil51.tsp,Farthest Insertion,470.294,Node Shift,463.223,7.07107
+eil76.tsp,Nearest Neighbour,711.993,2-opt,599.053,112.94
+eil76.tsp,Nearest Neighbour,711.993,Node Swap,628.954,83.0393
+eil76.tsp,Nearest Neighbour,711.993,Node Shift,711.503,0.490007
+eil76.tsp,Nearest Insertion,612.391,2-opt,597.695,14.6962
+eil76.tsp,Nearest Insertion,612.391,Node Swap,597.695,14.6962
+eil76.tsp,Nearest Insertion,612.391,Node Shift,611.913,0.478356
+eil76.tsp,Farthest Insertion,585.667,2-opt,584.441,1.22579
+eil76.tsp,Farthest Insertion,585.667,Node Swap,584.441,1.22579
+eil76.tsp,Farthest Insertion,585.667,Node Shift,580.282,5.38516
+eil101.tsp,Nearest Neighbour,825.242,2-opt,677.781,147.462
+eil101.tsp,Nearest Neighbour,825.242,Node Swap,721.405,103.837
+eil101.tsp,Nearest Neighbour,825.242,Node Shift,824.981,0.261332
+eil101.tsp,Nearest Insertion,702.96,2-opt,689.193,13.767
+eil101.tsp,Nearest Insertion,702.96,Node Swap,689.193,13.767
+eil101.tsp,Nearest Insertion,702.96,Node Shift,696.636,6.32456
+eil101.tsp,Farthest Insertion,686.735,2-opt,684.131,2.60385
+eil101.tsp,Farthest Insertion,686.735,Node Swap,684.131,2.60385
+eil101.tsp,Farthest Insertion,686.735,Node Shift,682.586,4.14872
+kroA100.tsp,Nearest Neighbour,26856.4,2-opt,22955.9,3900.48
+kroA100.tsp,Nearest Neighbour,26856.4,Node Swap,24512.2,2344.21
+kroA100.tsp,Nearest Neighbour,26856.4,Node Shift,26597.6,258.754
+kroA100.tsp,Nearest Insertion,24307.8,2-opt,23556.6,751.139
+kroA100.tsp,Nearest Insertion,24307.8,Node Swap,23556.6,751.139
+kroA100.tsp,Nearest Insertion,24307.8,Node Shift,24265.1,42.6452
+kroA100.tsp,Farthest Insertion,23358.3,2-opt,23026.7,331.634
+kroA100.tsp,Farthest Insertion,23358.3,Node Swap,23229,129.323
+kroA100.tsp,Farthest Insertion,23358.3,Node Shift,23352.1,6.14879
+kroB100.tsp,Nearest Neighbour,29155,2-opt,22774,6381.03
+kroB100.tsp,Nearest Neighbour,29155,Node Swap,28594.2,560.858
+kroB100.tsp,Nearest Neighbour,29155,Node Shift,29059.7,95.3799
+kroB100.tsp,Nearest Insertion,25580.9,2-opt,24155.2,1425.71
+kroB100.tsp,Nearest Insertion,25580.9,Node Swap,24442.3,1138.66
+kroB100.tsp,Nearest Insertion,25580.9,Node Shift,25462.5,118.377
+kroB100.tsp,Farthest Insertion,23222.1,2-opt,23135.7,86.4
+kroB100.tsp,Farthest Insertion,23222.1,Node Swap,23174.7,47.3684
+kroB100.tsp,Farthest Insertion,23222.1,Node Shift,23168.9,53.2125
+kroC100.tsp,Nearest Neighbour,26327.4,2-opt,22533.7,3793.63
+kroC100.tsp,Nearest Neighbour,26327.4,Node Swap,25667.4,659.939
+kroC100.tsp,Nearest Neighbour,26327.4,Node Shift,26308.3,19.0848
+kroC100.tsp,Nearest Insertion,25262.2,2-opt,24341.7,920.458
+kroC100.tsp,Nearest Insertion,25262.2,Node Swap,24447.6,814.598
+kroC100.tsp,Nearest Insertion,25262.2,Node Shift,25109.6,152.566
+kroC100.tsp,Farthest Insertion,21698.8,2-opt,21510.2,188.636
+kroC100.tsp,Farthest Insertion,21698.8,Node Swap,21510.2,188.636
+kroC100.tsp,Farthest Insertion,21698.8,Node Shift,21666.5,32.311
+kroD100.tsp,Nearest Neighbour,26950.5,2-opt,22805,4145.49
+kroD100.tsp,Nearest Neighbour,26950.5,Node Swap,26580.8,369.651
+kroD100.tsp,Nearest Neighbour,26950.5,Node Shift,26946.4,4.0627
+kroD100.tsp,Nearest Insertion,25204.3,2-opt,24251.7,952.601
+kroD100.tsp,Nearest Insertion,25204.3,Node Swap,24967.1,237.188
+kroD100.tsp,Nearest Insertion,25204.3,Node Shift,25184.6,19.6843
+kroD100.tsp,Farthest Insertion,22036.2,2-opt,21774.9,261.322
+kroD100.tsp,Farthest Insertion,22036.2,Node Swap,21935.4,100.785
+kroD100.tsp,Farthest Insertion,22036.2,Node Shift,21942.9,93.3488
+kroE100.tsp,Nearest Neighbour,27587.2,2-opt,24312.1,3275.07
+kroE100.tsp,Nearest Neighbour,27587.2,Node Swap,26041.9,1545.26
+kroE100.tsp,Nearest Neighbour,27587.2,Node Shift,27513.2,74.027
+kroE100.tsp,Nearest Insertion,25902,2-opt,23338,2563.98
+kroE100.tsp,Nearest Insertion,25902,Node Swap,25065.3,836.735
+kroE100.tsp,Nearest Insertion,25902,Node Shift,25846.3,55.6714
+kroE100.tsp,Farthest Insertion,23517,2-opt,22820,697.016
+kroE100.tsp,Farthest Insertion,23517,Node Swap,23198.7,318.24
+kroE100.tsp,Farthest Insertion,23517,Node Shift,23360.5,156.45
+lin105.tsp,Nearest Neighbour,20362.8,2-opt,16199.7,4163.05
+lin105.tsp,Nearest Neighbour,20362.8,Node Swap,19631.4,731.339
+lin105.tsp,Nearest Neighbour,20362.8,Node Shift,20331.8,31
+lin105.tsp,Nearest Insertion,16934.6,2-opt,15849.7,1084.96
+lin105.tsp,Nearest Insertion,16934.6,Node Swap,16514.1,420.482
+lin105.tsp,Nearest Insertion,16934.6,Node Shift,16822,112.581
+lin105.tsp,Farthest Insertion,15372.4,2-opt,15279.7,92.6858
+lin105.tsp,Farthest Insertion,15372.4,Node Swap,15279.7,92.6858
+lin105.tsp,Farthest Insertion,15372.4,Node Shift,15341.4,31
+lin318.tsp,Nearest Neighbour,54033.6,2-opt,46408.4,7625.16
+lin318.tsp,Nearest Neighbour,54033.6,Node Swap,53239.4,794.226
+lin318.tsp,Nearest Neighbour,54033.6,Node Shift,54002.6,31
+lin318.tsp,Nearest Insertion,49454.8,2-opt,46068,3386.76
+lin318.tsp,Nearest Insertion,49454.8,Node Swap,48296.6,1158.21
+lin318.tsp,Nearest Insertion,49454.8,Node Shift,49342.2,112.581
+lin318.tsp,Farthest Insertion,45874.7,2-opt,45312,562.71
+lin318.tsp,Farthest Insertion,45874.7,Node Swap,45509.7,365.033
+lin318.tsp,Farthest Insertion,45874.7,Node Shift,45843.7,31
+pr76.tsp,Nearest Neighbour,153462,2-opt,116179,37283.2
+pr76.tsp,Nearest Neighbour,153462,Node Swap,123434,30027.8
+pr76.tsp,Nearest Neighbour,153462,Node Shift,152533,928.749
+pr76.tsp,Nearest Insertion,125936,2-opt,119413,6523.59
+pr76.tsp,Nearest Insertion,125936,Node Swap,120443,5493.54
+pr76.tsp,Nearest Insertion,125936,Node Shift,125818,118.343
+pr76.tsp,Farthest Insertion,119693,2-opt,114557,5135.64
+pr76.tsp,Farthest Insertion,119693,Node Swap,119218,475.312
+pr76.tsp,Farthest Insertion,119693,Node Shift,118845,847.79
+pr124.tsp,Nearest Neighbour,69299.4,2-opt,62757,6542.42
+pr124.tsp,Nearest Neighbour,69299.4,Node Swap,65186.5,4112.9
+pr124.tsp,Nearest Neighbour,69299.4,Node Shift,69058.3,241.115
+pr124.tsp,Nearest Insertion,65318.2,2-opt,62237.5,3080.66
+pr124.tsp,Nearest Insertion,65318.2,Node Swap,63935.6,1382.56
+pr124.tsp,Nearest Insertion,65318.2,Node Shift,65006.2,312
+pr124.tsp,Farthest Insertion,65845.8,2-opt,65845.8,0
+pr124.tsp,Farthest Insertion,65845.8,Node Swap,65845.8,0
+pr124.tsp,Farthest Insertion,65845.8,Node Shift,65533.8,312
+pr144.tsp,Nearest Neighbour,61650.7,2-opt,61243.8,406.915
+pr144.tsp,Nearest Neighbour,61650.7,Node Swap,61264.5,386.202
+pr144.tsp,Nearest Neighbour,61650.7,Node Shift,61594.3,56.417
+pr144.tsp,Nearest Insertion,73033.1,2-opt,59680,13353.1
+pr144.tsp,Nearest Insertion,73033.1,Node Swap,72562.9,470.273
+pr144.tsp,Nearest Insertion,73033.1,Node Shift,73029,4.13813
+pr144.tsp,Farthest Insertion,61972.3,2-opt,61647.1,325.137
+pr144.tsp,Farthest Insertion,61972.3,Node Swap,61972.3,0
+pr144.tsp,Farthest Insertion,61972.3,Node Shift,61822.3,150
+rat99.tsp,Nearest Neighbour,1564.72,2-opt,1292.56,272.161
+rat99.tsp,Nearest Neighbour,1564.72,Node Swap,1387.87,176.853
+rat99.tsp,Nearest Neighbour,1564.72,Node Shift,1550.51,14.2127
+rat99.tsp,Nearest Insertion,1482.02,2-opt,1364.87,117.151
+rat99.tsp,Nearest Insertion,1482.02,Node Swap,1412.23,69.7882
+rat99.tsp,Nearest Insertion,1482.02,Node Shift,1465.02,17
+rat99.tsp,Farthest Insertion,1318.7,2-opt,1297.91,20.7851
+rat99.tsp,Farthest Insertion,1318.7,Node Swap,1297.91,20.7851
+rat99.tsp,Farthest Insertion,1318.7,Node Shift,1301.7,17
+rat195.tsp,Nearest Neighbour,2761.96,2-opt,2489.73,272.228
+rat195.tsp,Nearest Neighbour,2761.96,Node Swap,2671.18,90.7747
+rat195.tsp,Nearest Neighbour,2761.96,Node Shift,2747.96,14
+rat195.tsp,Nearest Insertion,2814.57,2-opt,2593,221.571
+rat195.tsp,Nearest Insertion,2814.57,Node Swap,2664.06,150.516
+rat195.tsp,Nearest Insertion,2814.57,Node Shift,2794.35,20.2237
+rat195.tsp,Farthest Insertion,2599.67,2-opt,2588.52,11.1549
+rat195.tsp,Farthest Insertion,2599.67,Node Swap,2588.52,11.1549
+rat195.tsp,Farthest Insertion,2599.67,Node Shift,2579.67,20
+st70.tsp,Nearest Neighbour,805.531,2-opt,727.199,78.3322
+st70.tsp,Nearest Neighbour,805.531,Node Swap,766.498,39.0336
+st70.tsp,Nearest Neighbour,805.531,Node Shift,803.075,2.456
+st70.tsp,Nearest Insertion,778.995,2-opt,726.333,52.662
+st70.tsp,Nearest Insertion,778.995,Node Swap,742.434,36.5604
+st70.tsp,Nearest Insertion,778.995,Node Shift,776.694,2.30059
+st70.tsp,Farthest Insertion,725.186,2-opt,725.186,0
+st70.tsp,Farthest Insertion,725.186,Node Swap,725.186,0
+st70.tsp,Farthest Insertion,725.186,Node Shift,720.944,4.24264
